@@ -1,0 +1,12 @@
+{
+  "title": "Universal models for quantum permutation groups",
+  "description": "<p>We study the universal matrix models of the quantum permutation groups G &sub; S<sub>N</sub><sup>+</sup>, where the projections have dimensions proportional to the Haar integrals of the coordinates, and the question of their inner faithfulness. For general G we characterize the existence of stationary models, show that the corresponding heights can be far apart, and discuss the finite quantum groups, the free products and the free wreath products. For S<sub>N</sub><sup>+</sup> we study the tangent operators at the classical points of the model space, whose anticommutators produce a copy of so<sub>3</sub> at N = 4. This leads to a criterion for a quantum subgroup G &sub; S<sub>N</sub><sup>+</sup> to generate S<sub>N</sub><sup>+</sup> together with S<sub>N</sub>, which applies to graphs, group duals and Weyl models. We also construct inner faithful flat models of S<sub>N</sub><sup>+</sup> with rational entries.</p><p>The paper comes with Python code, described in README.md.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {"name": "GPT 6.2"},
+    {"name": "Opus 5.5"},
+    {"name": "Banica, Teodor", "affiliation": "CY Cergy Paris Université", "orcid": "0000-0003-4680-0364"}
+  ],
+  "keywords": ["quantum permutation group", "matrix model", "inner faithfulness", "stationary model", "tangent operator", "maximality conjecture", "free wreath product", "Weyl model"]
+}
