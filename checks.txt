@@ -1,0 +1,5 @@
+N=2: interval=35/16, nested=17/8, commutator difference=1/16 (exact)
+N=4, z=+1: two-block coordinate=1/8, G=139/128 (exact)
+N=4, z=-1: two-block coordinate=0, G=69/64 (exact)
+One-block tensors agree at z=+1,-1 in degrees 1,2,3,4 (exact finite check)
+RESULT: all partition checks passed

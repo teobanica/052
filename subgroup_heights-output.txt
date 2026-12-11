@@ -1,0 +1,1 @@
+A4 on 6 edges: column rank 12, each fiber has size 2.

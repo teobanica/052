@@ -1,0 +1,10 @@
+Z2 * Z3, length 9: 19683 words, 1346 identities, all color tests passed
+Z3 * Z3, length 7: 16384 words, 756 identities, all color tests passed
+All six sign changes commute with reduction on those words
+Three colors, length 1: 3 reduced patterns with orbit size 2
+Three colors, length 2: 6 reduced patterns with orbit size 4
+Three colors, length 3: 12 reduced patterns with orbit size 8
+Three colors, length 4: 24 reduced patterns with orbit size 16
+Three colors, length 5: 48 reduced patterns with orbit size 32
+Three colors, length 6: 96 reduced patterns with orbit size 64
+Three colors, length 7: 192 reduced patterns with orbit size 128

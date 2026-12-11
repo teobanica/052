@@ -1,0 +1,17 @@
+cyclic Latin square, N=3: intercalates 0, nontrivial first order deformations 0
+cyclic Latin square, N=5: intercalates 0, nontrivial first order deformations 0
+cyclic Latin square, N=7: intercalates 0, nontrivial first order deformations 0
+Latin square with 2x2 subsquares, N=4: intercalates 4, nontrivial first order deformations 4
+Latin square with 2x2 subsquares, N=5: intercalates 4, nontrivial first order deformations 8
+Latin square with 2x2 subsquares, N=6: intercalates 9, nontrivial first order deformations 24
+N=4: expected dimension 2N^2(N-1) - N(N-1)(2N-1) = 12, dimension of the orbit U_N/T^N of a Latin square point = 12
+N=5: expected dimension 2N^2(N-1) - N(N-1)(2N-1) = 20, dimension of the orbit U_N/T^N of a Latin square point = 20
+N=6: expected dimension 2N^2(N-1) - N(N-1)(2N-1) = 30, dimension of the orbit U_N/T^N of a Latin square point = 30
+N=7: expected dimension 2N^2(N-1) - N(N-1)(2N-1) = 42, dimension of the orbit U_N/T^N of a Latin square point = 42
+Weyl family, n=2, N=4: random x gives a magic basis: True; x=1 gives a Latin square point: True
+Weyl family, n=3, N=9: random x gives a magic basis: True; x=1 gives a Latin square point: True
+Fourier matrix F_4: magic basis True
+Fourier matrix F_5: magic basis True
+Fourier matrix F_6: magic basis True
+4 x 4 Hadamard family, q=0.3: Hadamard True, magic basis True
+4 x 4 Hadamard family, q=1.1: Hadamard True, magic basis True

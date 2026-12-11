@@ -1,0 +1,7 @@
+N=4 p=5 tau=[(0, 1), (2, 3)]: columns 51, Catalan 42, rank mod P 9 (target 9): certified
+N=4 p=6 tau=[(0, 1), (2, 3)]: columns 187, Catalan 132, rank mod P 55 (target 55): certified
+N=4 p=7 tau=[(0, 1), (2, 3)]: columns 715, Catalan 429, rank mod P 286 (target 286): certified
+N=5 p=5 tau=[(0, 1), (2, 3, 4)]: columns 52, Catalan 42, rank mod P 10 (target 10): certified
+N=5 p=6 tau=[(0, 1), (2, 3, 4)]: columns 202, Catalan 132, rank mod P 70 (target 70): certified
+N=6 p=5 tau=[(0, 1), (2, 3), (4, 5)]: columns 52, Catalan 42, rank mod P 10 (target 10): certified
+N=6 p=6 tau=[(0, 1), (2, 3), (4, 5)]: columns 203, Catalan 132, rank mod P 71 (target 71): certified

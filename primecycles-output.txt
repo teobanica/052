@@ -1,0 +1,14 @@
+q=3, length 8: 7396 balanced, 3004 tangent zeros, all pass congruence
+q=5, length 6: 10760 balanced, 5408 tangent zeros, all pass congruence
+q=7, length 5: 5820 balanced, 4020 tangent zeros, all pass congruence
+q=3: transitivity for every choice through length 6, sample orbit at 13 = 8192
+q=5: transitivity for every choice through length 6, sample orbit at 13 = 8192
+q=7: transitivity for every choice through length 6, sample orbit at 13 = 8192
+q=3: multiplier order 2, orbit at length 10 = 1024 of 1024
+q=3: 4 trivial alternating Heisenberg words of length 6
+q=5: multiplier order 2, orbit at length 8 = 256 of 256
+q=5: 48 trivial alternating Heisenberg words of length 6
+q=7: multiplier order 3, orbit at length 7 = 2187 of 2187
+q=7: 180 trivial alternating Heisenberg words of length 6
+q=11: multiplier order 5, orbit at length 5 = 3125 of 3125
+q=11: 900 trivial alternating Heisenberg words of length 6

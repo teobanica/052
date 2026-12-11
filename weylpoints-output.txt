@@ -1,0 +1,7 @@
+x = R_1 diag(1,w,1) R_2, with R_1 = [['1/3', '-14/15', '2/15'], ['-2/3', '-1/3', '-2/3'], ['2/3', '2/15', '-11/15']]
+                          and R_2 = [['3/7', '-2/7', '-6/7'], ['-6/7', '-3/7', '-2/7'], ['-2/7', '6/7', '-3/7']]
+p=4: dim F_p=15, Catalan=14, rank of T_p^x-1 on F_p mod P=1, target=1: kernel = noncrossing span  [0s]
+p=5: dim F_p=52, Catalan=42, rank of T_p^x-1 on F_p mod P=10, target=10: kernel = noncrossing span  [0s]
+p=6: dim F_p=203, Catalan=132, rank of T_p^x-1 on F_p mod P=71, target=71: kernel = noncrossing span  [19s]
+check, x=1 (Latin square of Z_3 x Z_3), p=4: rank=0 (expected 0)
+check, x=1 (Latin square of Z_3 x Z_3), p=5: rank=0 (expected 0)

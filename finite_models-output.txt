@@ -1,0 +1,32 @@
+S_3 on 3 points: |G| = 6, 6 irreducibles, rank of E = 5 (not injective)
+  m=1, K=3: 2 components, dimensions [6], homogeneous, uniform average regular
+  m=2, K=6: 3 components, dimensions [24, 30], not homogeneous (dimensions differ), uniform average regular
+  m=3, K=9: 4 components, dimensions [54, 66], not homogeneous (dimensions differ), uniform average regular
+  m=4, K=12: 5 components, dimensions [96, 114, 120], not homogeneous (dimensions differ), uniform average regular
+  m=5, K=15: 6 components, dimensions [150, 174, 186], not homogeneous (dimensions differ), uniform average regular
+  m=6, K=18: 7 components, dimensions [216, 246, 264, 270], not homogeneous (dimensions differ), uniform average regular
+S_4 on 4 points: |G| = 24, 24 irreducibles, rank of E = 10 (not injective)
+  m=1, K=4: 24 components, dimensions [12], homogeneous, uniform average regular
+  m=2, K=8: 411 components, dimensions [48, 52, 54, 56], not homogeneous (dimensions differ), uniform average regular
+A_4 on 6 edges: |G| = 12, 12 irreducibles, rank of E = 12 (injective)
+  m=1, K=6: no points
+  m=2, K=12: 1 components, dimensions [132], homogeneous, uniform average regular
+  m=3, K=18: no points
+  m=4, K=24: 1 components, dimensions [528], homogeneous, uniform average regular
+Z_3 on 3 points: |G| = 3, 3 irreducibles, rank of E = 3 (injective)
+  m=1, K=3: 1 components, dimensions [6], homogeneous, uniform average regular
+  m=2, K=6: 1 components, dimensions [24], homogeneous, uniform average regular
+  m=3, K=9: 1 components, dimensions [54], homogeneous, uniform average regular
+  m=4, K=12: 1 components, dimensions [96], homogeneous, uniform average regular
+dual of S_3, blocks <(12)>,<(123)>: |G| = 6, 3 irreducibles, rank of E = 3 (injective)
+  m=1, K=6: 1 components, dimensions [30], homogeneous, uniform average regular
+  m=2, K=12: 1 components, dimensions [120], homogeneous, uniform average regular
+  m=3, K=18: 1 components, dimensions [270], homogeneous, uniform average regular
+  m=4, K=24: 1 components, dimensions [480], homogeneous, uniform average regular
+dual of S_3, blocks <(12)>,<(23)>: |G| = 6, 3 irreducibles, rank of E = 2 (not injective)
+  m=1, K=2: 2 components, dimensions [2, 3], not homogeneous (dimensions differ)
+  m=2, K=4: 3 components, dimensions [8, 12, 13], not homogeneous (dimensions differ)
+  m=3, K=6: 4 components, dimensions [18, 27, 30], not homogeneous (dimensions differ)
+  m=4, K=8: 5 components, dimensions [32, 45, 48, 52, 53], not homogeneous (dimensions differ)
+  m=5, K=10: 6 components, dimensions [50, 67, 75, 78, 82, 83], not homogeneous (dimensions differ)
+  m=6, K=12: 7 components, dimensions [72, 93, 108, 117, 120], not homogeneous (dimensions differ)

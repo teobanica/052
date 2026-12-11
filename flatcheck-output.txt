@@ -1,0 +1,10 @@
+1. convolution of flat Fourier model (N=4) with 2x2 dihedral model: ranks {2} (balanced: all 2), max |T^conv - T^rho T^sigma| for p<=3: 5.6e-17
+2. h(u_ij u_kl), i!=k, j!=l, N=5: 0.050000 vs 1/(N(N-1)) = 0.050000
+3. random x in A, N=3, all partitions p<=4: Thm 10.4 err 3.8e-15, Prop 10.2 err 1.1e-15, Thm 10.5 identity err 2.0e-16; Fourier magic basis, noncrossing Phi_pi - 1: 4.4e-16
+4. example of order 2: M ok, Psi(M) ok, Psi(M)=3M/2-I/4, Phi_12|34|56, Phi_16|25|34 = (True, True, True, Fraction(35, 16), Fraction(17, 8))
+5. z=1: coord (0.125+0j) vs (1+z)/16=0.125, Phi_12|34=1.085937500000 vs (277+Re z)/256=1.085937500000, rows orthonormal True, |det col|=1/sqrt2 True
+5. z=-1: coord 0j vs (1+z)/16=0.0, Phi_12|34=1.078125000000 vs (277+Re z)/256=1.078125000000, rows orthonormal True, |det col|=1/sqrt2 True
+5. z=1j: coord (0.0625+0.0625j) vs (1+z)/16=(0.0625+0.0625j), Phi_12|34=1.082031250000 vs (277+Re z)/256=1.082031250000, rows orthonormal True, |det col|=1/sqrt2 True
+5. z=(0.7648421872844885+0.644217687237691j): coord (0.110302636705+0.040263605452j) vs (1+z)/16=(0.11030263670528054+0.04026360545235569j), Phi_12|34=1.085018914794 vs (277+Re z)/256=1.085018914794, rows orthonormal True, |det col|=1/sqrt2 True
+   table at generic z: {'16': 16, '1/4': 72, '1/16': 32, '|1+z|^2/16': 8, '0': 128}
+   one-block tensors tr(B_I), |I|<=5, max variation in z: 5.6e-17

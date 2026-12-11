@@ -1,0 +1,4 @@
+Trace -8/15 19/21
+Trace squared modulus 5827/3675
+Nonzero coefficients 64 of 64
+Minimum squared modulus before normalization 524932/17364375

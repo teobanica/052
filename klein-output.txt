@@ -1,0 +1,13 @@
+leg flip formula, N=4, p=3: True
+leg flip formula, N=5, p=3: True
+leg flip formula, N=6, p=3: True
+N=4, p=1: relations True, so_3 relations True, Casimir k(k+1) True, weights True, common kernel 1 = Catalan 1: True
+N=4, p=2: relations True, so_3 relations True, Casimir k(k+1) True, weights True, common kernel 2 = Catalan 2: True
+N=4, p=3: relations True, so_3 relations True, Casimir k(k+1) True, weights True, common kernel 5 = Catalan 5: True
+N=4, p=4: relations True, so_3 relations True, Casimir k(k+1) True, weights True, common kernel 14 = Catalan 14: True
+N=4, p=5: relations True, so_3 relations True, Casimir k(k+1) True, weights True, common kernel 42 = Catalan 42: True
+N=5, p=2, sum of the Casimirs over the 4-point subsets, eigenvalue: multiplicity {0.0: 2, 7.5: 12, 18.0: 5, 20.0: 6}
+anticommutator gives the tangent vector at (ad)(bc), N=6, p=2: True
+anticommutator gives the tangent vector at (ad)(bc), N=6, p=3: True
+anticommutator gives the tangent vector at (ad)(bc), N=7, p=2: True
+anticommutator gives the tangent vector at (ad)(bc), N=7, p=3: True

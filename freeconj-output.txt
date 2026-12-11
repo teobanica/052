@@ -1,0 +1,6 @@
+sign: smallest singular value of the compression, random pair 0.1617, basis pair 0.0
+standard: smallest singular value of the compression, random pair 0.2830, basis pair 0.0
+p=1: fixed dimension at U=1: 2, at random U: 2, free partition vectors: 2
+p=2: fixed dimension at U=1: 8, at random U: 6, free partition vectors: 6
+p=3: fixed dimension at U=1: 40, at random U: 22, free partition vectors: 22
+p=4: fixed dimension at U=1: 224, at random U: 90, free partition vectors: 90

@@ -1,0 +1,21 @@
+N=4 with 2x2 subsquares: intercalates 4, nontrivial tangent dim 4
+   p=2: joint kernel 2, Catalan 2, S_N-fixed 2
+   p=3: joint kernel 5, Catalan 5, S_N-fixed 5
+   p=4: joint kernel 14, Catalan 14, S_N-fixed 15
+   p=5: joint kernel 42, Catalan 42, S_N-fixed 51
+   p=6: joint kernel 132, Catalan 132, S_N-fixed 187
+N=5 cyclic: intercalates 0, nontrivial tangent dim 0
+   p=2: joint kernel 2, Catalan 2, S_N-fixed 2
+   p=3: joint kernel 5, Catalan 5, S_N-fixed 5
+   p=4: joint kernel 15, Catalan 14, S_N-fixed 15
+N=5 with 2x2 subsquares: intercalates 4, nontrivial tangent dim 8
+   p=2: joint kernel 2, Catalan 2, S_N-fixed 2
+   p=3: joint kernel 5, Catalan 5, S_N-fixed 5
+   p=4: joint kernel 14, Catalan 14, S_N-fixed 15
+   p=5: joint kernel 42, Catalan 42, S_N-fixed 52
+   p=6: joint kernel 132, Catalan 132, S_N-fixed 202
+N=6 with 2x2 subsquares: intercalates 9, nontrivial tangent dim 24
+   p=2: joint kernel 2, Catalan 2, S_N-fixed 2
+   p=3: joint kernel 5, Catalan 5, S_N-fixed 5
+   p=4: joint kernel 14, Catalan 14, S_N-fixed 15
+
